@@ -1,7 +1,10 @@
 # [CVPR 2025] SegMAN: Omni-scale Context Modeling with State Space Models and Local Attention for Semantic Segmentation
 
-Official Pytorch implementation of [SegMAN: Omni-scale Context Modeling with State Space Models
+- 📄 Official Pytorch implementation of [SegMAN: Omni-scale Context Modeling with State Space Models
 and Local Attention for Semantic Segmentation](https://arxiv.org/abs/2412.11890)
+
+- 🎉 **Accepted to TPAMI 2026** — our extension of SegMAN as a SOTA vision backbone!
+  [![Code](https://img.shields.io/badge/Code-A2Mamba-blue?logo=github)](https://github.com/LMMMEng/A2Mamba) [![Paper](https://img.shields.io/badge/arXiv-2507.16624-b31b1b?logo=arxiv)](https://arxiv.org/abs/2507.16624).
 
 ![SegMAN](assets/model.png)
 
@@ -141,11 +144,20 @@ Replace ```img_path```, ```config_file```, and ```checkpoint_file``` with the im
 Our implementation is based on [MMSegmentaion](https://github.com/open-mmlab/mmsegmentation/tree/v0.24.1), [Natten](https://github.com/SHI-Labs/NATTEN), [VMamba](https://github.com/MzeroMiko/VMamba), and [SegFormer](https://github.com/NVlabs/SegFormer). We gratefully thank the authors.
 
 ## Citation
+
+If you find this project useful for your research, please consider citing:
 ```
 @inproceedings{SegMAN,
     title={SegMAN: Omni-scale Context Modeling with State Space Models and Local Attention for Semantic Segmentation},
     author={Yunxiang Fu and Meng Lou and Yizhou Yu},
     booktitle={IEEE/CVF Conference on Computer Vision and Pattern Recognition},
     year={2025}
+}
+
+@article{lou2026a2mamba,
+  title={A2Mamba: Attention-augmented State Space Models for Visual Recognition},
+  author={Lou, Meng and Fu, Yunxiang and Yu, Yizhou},
+  journal={IEEE Transactions on Pattern Analysis and Machine Intelligence},
+  year={2026}
 }
 ```
