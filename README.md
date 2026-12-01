@@ -54,7 +54,7 @@ pip install -r requirements.txt
 ```
 
 ## Training
-Download the ImageNet-1k pretrained weights [here](https://drive.google.com/drive/folders/1QYU7nhpe0ddH7bPxI7VH4drc__07uEHs?usp=sharing) and put them in a folder ```pretrained/```. Navigate to the segmentation directory:
+Download the ImageNet-1k pretrained weights [here](https://drive.google.com/drive/folders/1QYU7nhpe0ddH7bPxI7VH4drc__07uEHs?usp=sharing) and put them in a folder ```pretrained/```. For mainland users, weights can be downloaded using [百度网盘](https://pan.baidu.com/s/1XXIy9OJWDqqpWytlXDLN5w), 提取码: segm. Navigate to the segmentation directory:
 ```shell
 cd segmentation
 ```
@@ -69,7 +69,7 @@ bash tools/dist_train.sh local_configs/segman/base/segman_b_ade.py <GPU_NUM> --w
 ```
 
 ## Evaluation
-Download `trained weights` for segmentation models at [google drive](https://drive.google.com/drive/folders/1C2bmb7KP7mECm9c04NCrUAJQGsEf_bQ4?usp=sharing). Navigate to the segmentation directory:
+Download `trained weights` for segmentation models at [google drive](https://drive.google.com/drive/folders/1C2bmb7KP7mECm9c04NCrUAJQGsEf_bQ4?usp=sharing). For mainland users, weights can be downloaded using [百度网盘](https://pan.baidu.com/s/177rOllAdWTkxQgtA2sXj6g), 提取码: segm. Navigate to the segmentation directory:
 ```shell
 cd segmentation
 ```
